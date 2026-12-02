@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Oğuz 👋
 
-<!--
-**OguzKaganAslan/OguzKaganAslan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Industrial engineer, digital marketer and founder of
+**[We4Max](https://we4max.com)**.
 
-Here are some ideas to get you started:
+**We4Max** is a community that changes the world
+together, one personal upgrade at a time:
+real-world tasks, verified and rewarded. Free, 18+.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌐 Website: [we4max.com](https://we4max.com)
+- 📱 Android app: [we4max.com/start](https://we4max.com/start)
+
+Follow We4Max:
+[LinkedIn](https://www.linkedin.com/company/we4max/) ·
+[X](https://x.com/we4maxapp) ·
+[Instagram](https://www.instagram.com/we4max) ·
+[TikTok](https://www.tiktok.com/@we4max) ·
+[Facebook](https://www.facebook.com/we4maxapp) ·
+[Pinterest](https://www.pinterest.com/we4max)
